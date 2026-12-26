@@ -11,11 +11,12 @@ Retrieval-Augmented Generation (RAG) application that ingests multi-page PDFs, i
 ## Tech Stack
 Python | Flask | LangChain | FAISS | Sentence-Transformers | LLM APIs | Prompt Engineering
 
-## Planned Project Structure
+## Project Structure
 - app.py — Flask REST API server
 - rag_pipeline.py — Chunking, FAISS indexing & retrieval logic
 - prompts.py — Grounded system prompt templates
 - requirements.txt
+- .env.example
 
 ## Setup
 Install dependencies from requirements.txt, configure your LLM API key in .env, then run python app.py.
